@@ -1,25 +1,13 @@
+//Playerクラスをインポート
+import { Player } from "./player.js";
+
 const reels = document.querySelectorAll(".reel"); //複数あるclass="reel"の要素を取得し変数"reels"に初期化
-const coinText = document.querySelector("#coin"); //id="coin"の要素を取得し変数"spinButton"に初期化
+const coinText = document.querySelector("#coin"); //id="coin"の要素を取得し変数"coinText"に初期化
 const spinButton = document.querySelector("#spin"); //id="spin"の要素を取得し変数"spinButton"に初期化
 const msg = document.querySelector("#message");//id="message"の要素を取得し変数"msg"に初期化
 const pchan = document.querySelector("#Pchan");//id="pchan"の要素を取得し変数"pchan"に初期化
 
-//プレイヤーclass
-class Player {
-    constructor(name,level,coin){
-        this.name = name;
-        this.level = level;
-        this.coin = coin;
-    }
-
-    useCoin(){
-        this.coin--;
-    }
-
-    showStatus(){console.log(`${this.name} Lv.${this.level} コイン：${this.coin}`)}
-}
-
-//インスタンスを作成
+//Playerクラスのインスタンスを作成
 const player = new Player("たろう",1,100);
 
 //表示するコインを更新
